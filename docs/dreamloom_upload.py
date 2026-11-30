@@ -1,4 +1,5 @@
-import os, sys, json, requests
+import os, sys, json, time, requests
+pub_at = sys.argv[sys.argv.index('--publish-at') + 1] if '--publish-at' in sys.argv else None  # e.g. 2026-11-30T15:00:00Z -> private until then
 slug, outdir = sys.argv[1], sys.argv[2]
 m = json.load(open(os.path.join(outdir, 'meta.json'))); path = os.path.join(outdir, 'video.mp4')
 assert m['slug'] == slug and os.path.getsize(path) > 0
@@ -14,7 +15,7 @@ up = ch[0]['contentDetails']['relatedPlaylists']['uploads']
 for i in s.get('https://www.googleapis.com/youtube/v3/playlistItems', params={'part':'snippet','playlistId':up,'maxResults':50}, timeout=60).json().get('items', []):
     if i['snippet']['title'] == m['title_en']: sys.exit('already uploaded: ' + i['snippet']['resourceId']['videoId'])
 body = {'snippet': {'title': m['title_en'], 'description': m['desc_en'], 'tags': m['tags'], 'categoryId': '1', 'defaultLanguage': 'en', 'defaultAudioLanguage': 'en'},
-        'status': {'privacyStatus': 'public', 'selfDeclaredMadeForKids': False},
+        'status': dict({'privacyStatus': 'private', 'publishAt': pub_at} if pub_at else {'privacyStatus': 'public'}, selfDeclaredMadeForKids=False),
         'localizations': {'ko': {'title': m['title_ko'], 'description': m['desc_ko']}}}
 h = s.post('https://www.googleapis.com/upload/youtube/v3/videos', params={'uploadType':'resumable','part':'snippet,status,localizations','notifySubscribers':'false'},
            headers={'X-Upload-Content-Type':'video/mp4','X-Upload-Content-Length':str(os.path.getsize(path))}, json=body, timeout=120)
@@ -23,6 +24,10 @@ with open(path, 'rb') as f:
     u = s.put(h.headers['Location'], data=f, headers={'Content-Type':'video/mp4'}, timeout=900)
 if not u.ok: sys.exit('upload failed HTTP %d %s' % (u.status_code, u.text[:300]))
 vid = u.json()['id']
-v = s.get('https://www.googleapis.com/youtube/v3/videos', params={'part':'snippet,status,localizations','id':vid}, timeout=60).json()['items'][0]
+for _ in range(6):
+    it = s.get('https://www.googleapis.com/youtube/v3/videos', params={'part':'snippet,status,localizations','id':vid}, timeout=60).json().get('items', [])
+    if it: break
+    time.sleep(10)
+v = it[0]
 assert v['snippet']['channelId'] == ch[0]['id']
-print(json.dumps({'slug': slug, 'video_id': vid, 'url': 'https://youtube.com/shorts/' + vid, 'privacy': v['status']['privacyStatus'], 'category': v['snippet']['categoryId'], 'lang': v['snippet'].get('defaultLanguage'), 'ko_localized': 'ko' in v.get('localizations', {})}, ensure_ascii=False))
+print(json.dumps({'slug': slug, 'video_id': vid, 'url': 'https://youtube.com/shorts/' + vid, 'privacy': v['status']['privacyStatus'], 'publish_at': v['status'].get('publishAt'), 'category': v['snippet']['categoryId'], 'lang': v['snippet'].get('defaultLanguage'), 'ko_localized': 'ko' in v.get('localizations', {})}, ensure_ascii=False))
