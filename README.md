@@ -1,5 +1,7 @@
 # 쏙쏙 건강백과 · Tiny Body Co. 채널 자료
 
+> **다른 계정·다른 AI로 이어 가려면 [`HANDOFF.md`](HANDOFF.md)부터 읽는다**(2026-11-30 최종 인수인계).
+
 두 유튜브 채널(쏙쏙 건강백과 @ssoksok-health, Tiny Body Co. @tinybodyco)의 제작 자료 백업 저장소.
 
 | 폴더 | 내용 |
