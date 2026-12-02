@@ -1,0 +1,27 @@
+{
+ "slug": "card_shuffle",
+ "title_en": "Every Good Shuffle Is a First in History #Shorts",
+ "title_ko": "카드를 섞을 때마다 역사상 처음 나온 순서",
+ "desc_en": "A deck of 52 cards can be ordered in 52! ways, about 8 followed by 67 zeros. Even shuffling once a second since the Big Bang would give only about 440 quadrillion shuffles, so a well-shuffled deck is almost surely in an order no one has ever held.\n\nSources: Harvey Mudd College Math Fun Facts (52! is about 8.07 x 10^67); Bayer & Diaconis (1992): about 7 riffle shuffles mix a deck well. The shuffle count is calculated: 13.8 billion years at one shuffle per second.\nDirected by L.S.M · Dreamloom Studio (Heosang Gongbang)\n\n#shorts #science",
+ "desc_ko": "카드 52장을 늘어놓는 순서는 52!가지, 8 뒤에 0이 67개쯤 붙는 수입니다. 빅뱅 때부터 1초에 한 번씩 섞어도 약 44경 번뿐이라, 잘 섞은 카드는 거의 확실히 누구도 쥐어 본 적 없는 순서입니다.\n\n출처: Harvey Mudd College Math Fun Facts(52! ≈ 8.07 × 10^67), Bayer & Diaconis(1992, 리플 셔플 약 7번이면 잘 섞임). 섞은 횟수는 138억 년 × 1초에 한 번으로 계산\n연출 L.S.M · 허상공방",
+ "tags": [
+  "카드",
+  "cards",
+  "카드 섞기",
+  "card shuffle",
+  "팩토리얼",
+  "factorial",
+  "52!",
+  "확률",
+  "probability",
+  "수학 상식",
+  "math",
+  "모션그래픽",
+  "motion graphics",
+  "허상공방",
+  "Dreamloom Studio"
+ ],
+ "related": null,
+ "file": "video.mp4",
+ "created": "2026-12-02T13:30:32+00:00"
+}
