@@ -304,6 +304,31 @@
    "slug": "andromeda_light",
    "dir": "shorts/andromeda_light",
    "created": "2026-12-02T14:11:15+00:00"
+  },
+  {
+   "slug": "mosquito_deadliest",
+   "dir": "shorts/mosquito_deadliest",
+   "created": "2026-12-02T14:40:56+00:00"
+  },
+  {
+   "slug": "krakatoa_sound",
+   "dir": "shorts/krakatoa_sound",
+   "created": "2026-12-02T14:40:57+00:00"
+  },
+  {
+   "slug": "subsea_cables",
+   "dir": "shorts/subsea_cables",
+   "created": "2026-12-02T14:40:58+00:00"
+  },
+  {
+   "slug": "coral_one_percent",
+   "dir": "shorts/coral_one_percent",
+   "created": "2026-12-02T14:40:59+00:00"
+  },
+  {
+   "slug": "milky_way_hidden",
+   "dir": "shorts/milky_way_hidden",
+   "created": "2026-12-02T14:41:00+00:00"
   }
  ],
  "per_run": 2
