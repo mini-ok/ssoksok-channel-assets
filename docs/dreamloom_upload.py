@@ -1,5 +1,6 @@
 import os, sys, json, time, requests
 pub_at = sys.argv[sys.argv.index('--publish-at') + 1] if '--publish-at' in sys.argv else None  # e.g. 2026-11-30T15:00:00Z -> private until then
+replace_id = sys.argv[sys.argv.index('--replace') + 1] if '--replace' in sys.argv else None  # old video ID being replaced (same title allowed only for it)
 slug, outdir = sys.argv[1], sys.argv[2]
 m = json.load(open(os.path.join(outdir, 'meta.json'))); path = os.path.join(outdir, 'video.mp4')
 assert m['slug'] == slug and os.path.getsize(path) > 0
@@ -13,7 +14,7 @@ print('channel ok', ch[0]['snippet']['customUrl'], ch[0]['id'])
 if '--check' in sys.argv: sys.exit()
 up = ch[0]['contentDetails']['relatedPlaylists']['uploads']
 for i in s.get('https://www.googleapis.com/youtube/v3/playlistItems', params={'part':'snippet','playlistId':up,'maxResults':50}, timeout=60).json().get('items', []):
-    if i['snippet']['title'] == m['title_en']: sys.exit('already uploaded: ' + i['snippet']['resourceId']['videoId'])
+    if i['snippet']['title'] == m['title_en'] and i['snippet']['resourceId']['videoId'] != replace_id: sys.exit('already uploaded: ' + i['snippet']['resourceId']['videoId'])
 body = {'snippet': {'title': m['title_en'], 'description': m['desc_en'], 'tags': m['tags'], 'categoryId': '1', 'defaultLanguage': 'en', 'defaultAudioLanguage': 'en'},
         'status': dict({'privacyStatus': 'private', 'publishAt': pub_at} if pub_at else {'privacyStatus': 'public'}, selfDeclaredMadeForKids=False),
         'localizations': {'ko': {'title': m['title_ko'], 'description': m['desc_ko']}}}
