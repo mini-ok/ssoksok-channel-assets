@@ -138,7 +138,7 @@ def C03(lt):
         if not flying[i] or i == C3_MAK:
             dab(img, sx0[i], sy0[i], s0[i] * 0.9, s0[i] * 0.5, 0, c)
             if up[i] or i == C3_MAK:
-                dab(img, sx0[i] + s0[i] * 0.5, sy0[i] - s0[i] * 0.25, s0[i] * 0.3, s0[i] * 0.3, 0, c * 1.4)
+                dab(img, sx0[i] + s0[i] * 0.55, sy0[i] - s0[i] * 0.35, s0[i] * 0.42, s0[i] * 0.38, 0, (236, 214, 160))  # 든 고개(크림빛 얼굴)
         else:
             fade = np.clip(1 - a[i] / 0.6, 0, 1)
             if fade > 0:
@@ -432,12 +432,13 @@ FN = 2600
 FX = FIELD.uniform(-60, 60, FN); FZ = 12 + FIELD.random(FN) ** 0.7 * 240
 FP = FIELD.uniform(0, 6.28, FN); FF = FIELD.integers(0, 2, FN) * 2 - 1
 FIELD_D = [Duck('adult', 60 + i) for i in range(4)] + [Duck('maknae', 70 + i) for i in range(2)]
-HERO13 = (-2.2, 20.0)
+HERO13 = (-0.4, 10.5)
 def C13(lt):
-    z = 1.18 - 0.18 * ease(lt / 15)
+    z = 1.6 - 0.6 * ease((lt - 1.0) / 13.0)
     img = bgview('paddy', z)
-    cam = cam_for(0.40, z, pos=(0, 4.5, 0))
-    pts = list(zip(FX, FZ, FP, FF, range(FN))) + [(HERO13[0], HERO13[1], 0.0, 1, -1)]
+    cam = cam_for(0.40, z, pos=(0, 2.5, 0))
+    near = [(-2.2, 12.0, 0.4, 1, 1), (1.4, 11.5, 1.9, -1, 2), (0.5, 15.5, 3.1, 1, 3), (-3.0, 15.0, 4.4, -1, 4), (2.8, 10.0, 5.0, -1, 5), (-1.2, 18.0, 2.2, 1, 6)]
+    pts = list(zip(FX, FZ, FP, FF, range(FN))) + near + [(HERO13[0], HERO13[1], 0.0, 1, -1)]
     X = np.array([p[0] for p in pts]); Z = np.array([p[1] for p in pts])
     sx, sy, zc = cam.project(X, np.zeros_like(X), Z)
     for j in np.argsort(-zc):
@@ -448,7 +449,8 @@ def C13(lt):
         if idx == -1:
             up = ease((lt - 4.0) / 1.4) * (1 - ease((lt - 9.0) / 1.4))
             pose = -1.0 + 3.0 * up                     # −1 쪼기 → 2 하늘
-            MAK.sit(img, sx[j], sy[j], sc * 1.0, pose=pose, flip=1, light=L_NIGHT * 1.1)
+            MAK.sit(img, sx[j], sy[j], sc * 1.0, pose=pose, flip=1, light=L_NIGHT * 1.25)
+            props.add_glow(img, sx[j], sy[j] - sc * 0.5, sc * 1.2, (0.8, 0.85, 1.0), 0.12 * up)
         else:
             FIELD_D[idx % 6].sit(img, sx[j], sy[j], sc, pose=pose, flip=fl, light=L_NIGHT)
     return img
@@ -500,8 +502,8 @@ def frame(t):
             lt = t - START[n]
             img = FUN[n](lt)
             fade = 1.0
-            if n == 'C12': fade = 1 - ease((lt - (d - 0.6)) / 0.6)
-            if n == 'C13': fade = ease(lt / 0.8)
+            if n == 'C12': fade = 1 - 0.85 * ease((lt - (d - 0.4)) / 0.4)
+            if n == 'C13': fade = 0.15 + 0.85 * ease(lt / 0.5)
             if n == 'T': fade = ease(lt / 0.8) * (1 - ease((lt - (d - 1.2)) / 1.2))
             out = finish(img)
             if fade < 1: out = (out.astype(np.float32) * fade).astype(np.uint8)
