@@ -9,7 +9,7 @@
 > **유튜브 채널(@dreamloom_studio) 업로드·쇼츠 작업은 `_channel/`** — 채널 설정·제목/설명 규칙(`README.md`), 올린 영상 전체 메타데이터(`videos.md`), 쇼츠 만드는 법(`shorts_playbook.md`), 쇼츠 도구(`tools/`).
 > 종이 지식 쇼츠 코드: `haedal/`(해의 달력), `simhae/`(얼마나 깊을까), `hive/`(벌집은 왜 육각형일까), 공용 움직임 함수 `jamo28/mg.py`.
 
-## 작품 목록과 상태 (2026-11-14 기준)
+## 작품 목록과 상태 (2026-12-02 기준)
 
 | 폴더 | 작품 | 길이 | 엔진 | 상태 |
 |---|---|---|---|---|
@@ -23,6 +23,7 @@
 | `jido/` | 〈지도〉 기술 시험 | — | three.js + three-gpu-pathtracer(브라우저 키트, PC GPU 경로 추적) | 이야기는 실패, 3D 기술만 이어 씀(`char3d`가 이 폴더의 node_modules를 씀) |
 | `jangdan/` | 〈장단〉 JANGDAN | 32초 | Python numpy·cv2(`_kit/vfx`) | 시험작(2026-11-22, 540p) — 박자 동기 먹→만화경 모션그래픽. `jangdan/README.md` |
 | `kkeokgi/` | 〈꺾기〉 KKEOKGI | 25.6초 | Python numpy·cv2(`_kit/vfx`) + 합성 거문고·북 | **1080p(2026-11-22)** — 로봇 춤 × 화풍 9종 전환 모션그래픽. `kkeokgi/README.md` |
+| `gunmu/` | 〈군무 群舞〉 MURMURATION | 2분 14초 | Python numpy·cv2 점묘 엔진(점 인형·리본 군무) + 합성 소리 | **애니매틱 v1(2026-12-02, 540p, 임시 소리)** — 스토리 `ideas/2026-11-26_gunmu_story.md`, 화풍 시험 `gunmu/test/`. 다시 만들기: `gunmu/README.md` |
 | `nova/`·`scale/` | 지식 쇼츠 1·2기 | 30~70초 | — | 비공개로 옮김(2026-11-28). 완성 영상은 채널과 `shorts-outbox` 브랜치에 있다 |
 | `ideas/` | 다음 작품 기획 | — | — | 후보 검토(`2026-11-09_review_and_pitches.md`), 〈점〉·〈파루〉 스토리 확장(`2026-11-09_jeom_paru_story.md`), 무음 기술 시험(`tests/`). 〈파루〉는 다음 후보 |
 
