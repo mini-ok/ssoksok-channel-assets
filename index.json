@@ -284,6 +284,26 @@
    "slug": "face_touch",
    "dir": "shorts/face_touch",
    "created": "2026-12-02T13:49:15+00:00"
+  },
+  {
+   "slug": "hair_35m",
+   "dir": "shorts/hair_35m",
+   "created": "2026-12-02T14:11:12+00:00"
+  },
+  {
+   "slug": "quake_minute",
+   "dir": "shorts/quake_minute",
+   "created": "2026-12-02T14:11:13+00:00"
+  },
+  {
+   "slug": "sun_90min",
+   "dir": "shorts/sun_90min",
+   "created": "2026-12-02T14:11:14+00:00"
+  },
+  {
+   "slug": "andromeda_light",
+   "dir": "shorts/andromeda_light",
+   "created": "2026-12-02T14:11:15+00:00"
   }
  ],
  "per_run": 2
