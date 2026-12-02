@@ -467,6 +467,33 @@
    "privacy": "private",
    "publish_at": "2026-12-20T03:00:00Z",
    "uploaded_at": "2026-12-02T14:16:32Z"
+  },
+  {
+   "slug": "square_wheel",
+   "video_id": "1Io6Mu9ahnQ",
+   "url": "https://youtube.com/shorts/1Io6Mu9ahnQ",
+   "privacy": "private",
+   "publish_at": "2026-12-20T15:00:00Z",
+   "uploaded_at": "2026-12-02T14:38:08Z",
+   "source": "user upload (chat), not shorts-outbox"
+  },
+  {
+   "slug": "two_bubbles",
+   "video_id": "sWEP5t4clCs",
+   "url": "https://youtube.com/shorts/sWEP5t4clCs",
+   "privacy": "private",
+   "publish_at": "2026-12-21T03:00:00Z",
+   "uploaded_at": "2026-12-02T14:38:11Z",
+   "source": "user upload (chat), not shorts-outbox"
+  },
+  {
+   "slug": "moire_nova",
+   "video_id": "vadExroh9eE",
+   "url": "https://youtube.com/shorts/vadExroh9eE",
+   "privacy": "private",
+   "publish_at": "2026-12-21T15:00:00Z",
+   "uploaded_at": "2026-12-02T14:38:15Z",
+   "source": "user upload (chat), not shorts-outbox"
   }
  ]
 }
