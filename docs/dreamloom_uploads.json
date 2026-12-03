@@ -759,9 +759,10 @@
    "slug": "earth_orbit_speed",
    "video_id": "YvRVAwoEAqI",
    "url": "https://youtube.com/shorts/YvRVAwoEAqI",
-   "privacy": "private",
-   "publish_at": "2027-01-06T03:00:00Z",
-   "uploaded_at": null
+   "privacy": "deleted",
+   "uploaded_at": null,
+   "note": "deleted 2026-12-03 (topic duplicate); slot taken by uranus_tilt",
+   "deleted_publish_at": "2027-01-06T03:00:00Z"
   },
   {
    "slug": "jupiter_1300_earths",
@@ -807,9 +808,10 @@
    "slug": "sound_underwater",
    "video_id": "xTtBorJfQd0",
    "url": "https://youtube.com/shorts/xTtBorJfQd0",
-   "privacy": "private",
-   "publish_at": "2027-01-09T03:00:00Z",
-   "uploaded_at": null
+   "privacy": "deleted",
+   "uploaded_at": null,
+   "note": "deleted 2026-12-03 (topic duplicate); slot taken by iss_sunrises",
+   "deleted_publish_at": "2027-01-09T03:00:00Z"
   },
   {
    "slug": "biggest_hailstone",
@@ -889,6 +891,134 @@
    "url": "https://youtube.com/shorts/25rZGf7KV2w",
    "privacy": "private",
    "publish_at": "2027-01-14T03:00:00Z",
+   "uploaded_at": null
+  },
+  {
+   "slug": "uranus_tilt",
+   "video_id": "sCY0nRpjj9k",
+   "url": "https://youtube.com/shorts/sCY0nRpjj9k",
+   "privacy": "private",
+   "publish_at": "2027-01-06T03:00:00Z",
+   "uploaded_at": null
+  },
+  {
+   "slug": "iss_sunrises",
+   "video_id": "DtKO-nRpC3U",
+   "url": "https://youtube.com/shorts/DtKO-nRpC3U",
+   "privacy": "private",
+   "publish_at": "2027-01-09T03:00:00Z",
+   "uploaded_at": null
+  },
+  {
+   "slug": "titan_lakes",
+   "video_id": "aj1Nm4k2wKg",
+   "url": "https://youtube.com/shorts/aj1Nm4k2wKg",
+   "privacy": "private",
+   "publish_at": "2027-01-14T15:00:00Z",
+   "uploaded_at": null
+  },
+  {
+   "slug": "moon_footprints",
+   "video_id": "b2NS4BHO8Zc",
+   "url": "https://youtube.com/shorts/b2NS4BHO8Zc",
+   "privacy": "private",
+   "publish_at": "2027-01-15T03:00:00Z",
+   "uploaded_at": null
+  },
+  {
+   "slug": "mauna_kea",
+   "video_id": "e3Ag59j5k94",
+   "url": "https://youtube.com/shorts/e3Ag59j5k94",
+   "privacy": "private",
+   "publish_at": "2027-01-15T15:00:00Z",
+   "uploaded_at": null
+  },
+  {
+   "slug": "everest_seafloor",
+   "video_id": "7Zx5eO1EBqo",
+   "url": "https://youtube.com/shorts/7Zx5eO1EBqo",
+   "privacy": "private",
+   "publish_at": "2027-01-16T03:00:00Z",
+   "uploaded_at": null
+  },
+  {
+   "slug": "oldest_zircon",
+   "video_id": "_SewH67zVbs",
+   "url": "https://youtube.com/shorts/_SewH67zVbs",
+   "privacy": "private",
+   "publish_at": "2027-01-16T15:00:00Z",
+   "uploaded_at": null
+  },
+  {
+   "slug": "angel_falls",
+   "video_id": "OEDhsl_DawM",
+   "url": "https://youtube.com/shorts/OEDhsl_DawM",
+   "privacy": "private",
+   "publish_at": "2027-01-17T03:00:00Z",
+   "uploaded_at": null
+  },
+  {
+   "slug": "rainbow_circle",
+   "video_id": "6NqJNC99skg",
+   "url": "https://youtube.com/shorts/6NqJNC99skg",
+   "privacy": "private",
+   "publish_at": "2027-01-17T15:00:00Z",
+   "uploaded_at": null
+  },
+  {
+   "slug": "butterfly_taste_feet",
+   "video_id": "j1v_hVRABfY",
+   "url": "https://youtube.com/shorts/j1v_hVRABfY",
+   "privacy": "private",
+   "publish_at": "2027-01-18T03:00:00Z",
+   "uploaded_at": null
+  },
+  {
+   "slug": "owl_head_270",
+   "video_id": "BcuJ5HcZnTs",
+   "url": "https://youtube.com/shorts/BcuJ5HcZnTs",
+   "privacy": "private",
+   "publish_at": "2027-01-18T15:00:00Z",
+   "uploaded_at": null
+  },
+  {
+   "slug": "crow_faces",
+   "video_id": "gpNPUPF5rvw",
+   "url": "https://youtube.com/shorts/gpNPUPF5rvw",
+   "privacy": "private",
+   "publish_at": "2027-01-19T03:00:00Z",
+   "uploaded_at": null
+  },
+  {
+   "slug": "starfish_no_blood",
+   "video_id": "D32EhOMKMkg",
+   "url": "https://youtube.com/shorts/D32EhOMKMkg",
+   "privacy": "private",
+   "publish_at": "2027-01-19T15:00:00Z",
+   "uploaded_at": null
+  },
+  {
+   "slug": "immortal_jellyfish",
+   "video_id": "z8kB9pk-Z1A",
+   "url": "https://youtube.com/shorts/z8kB9pk-Z1A",
+   "privacy": "private",
+   "publish_at": "2027-01-20T03:00:00Z",
+   "uploaded_at": null
+  },
+  {
+   "slug": "wombat_cubes",
+   "video_id": "F0U2p393umU",
+   "url": "https://youtube.com/shorts/F0U2p393umU",
+   "privacy": "private",
+   "publish_at": "2027-01-20T15:00:00Z",
+   "uploaded_at": null
+  },
+  {
+   "slug": "turtle_temperature",
+   "video_id": "0hb0z0jbvbs",
+   "url": "https://youtube.com/shorts/0hb0z0jbvbs",
+   "privacy": "private",
+   "publish_at": "2027-01-21T03:00:00Z",
    "uploaded_at": null
   }
  ]
