@@ -1,0 +1,29 @@
+{
+ "slug": "quietest_room",
+ "title_en": "In the World's Quietest Room, You Hear Your Own Heart",
+ "title_ko": "가장 조용한 방에서는 내 심장 소리가 들린다",
+ "desc_en": "The quietest place on Earth is an anechoic chamber at Microsoft, measured at -20.35 dBA. That is below the faintest sound a person can hear. Stay inside, and you start to hear your own heartbeat.\n\nSources: Guinness World Records (2015); CNN interview with designer Hundraj Gopal.\nDirected by L.S.M · Dreamloom Studio (Heosang Gongbang)\n\n#shorts #science",
+ "desc_ko": "지구에서 가장 조용한 곳은 마이크로소프트의 무향실로, -20.35 dBA로 측정됐습니다. 사람이 들을 수 있는 가장 작은 소리보다 조용합니다. 안에 머물면 자기 심장 소리가 들리기 시작합니다.\n\n출처: 기네스 세계 기록(2015); CNN, 설계자 Hundraj Gopal 인터뷰\n연출 L.S.M · 허상공방",
+ "tags": [
+  "무향실",
+  "anechoic chamber",
+  "고요",
+  "silence",
+  "소리",
+  "sound",
+  "심장",
+  "heartbeat",
+  "모션그래픽",
+  "motion graphics",
+  "허상공방",
+  "Dreamloom Studio"
+ ],
+ "related": null,
+ "file": "video.mp4",
+ "created": "2026-12-10T01:30:04+00:00",
+ "publish_at": "2026-12-25T09:00:00Z",
+ "first_comment": {
+  "en": "Silence, it turns out, isn't empty. Take every other sound away and there's a heartbeat that was there the whole time. Where do you go when you need things quiet?",
+  "ko": "세상 소리를 전부 걷어 내면 그제야 들리는 소리가 있어요. 처음부터 나와 같이 있던 소리요. 마음이 시끄러운 날 찾아가는 조용한 곳, 어디인가요?"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "slug": "horizon_5km",
+ "title_en": "The Horizon Is Only 4.7 km (2.9 mi) Away",
+ "title_ko": "수평선은 겨우 4.7km 앞에 있다",
+ "desc_en": "Standing on a beach, your eyes about 1.7 m (5.6 ft) up, the horizon is only about 4.7 km (2.9 mi) away. Climb 100 m (330 ft) and you see 36 km (22 mi). From the top of Everest, about 336 km (209 mi). And when you walk toward it, it moves ahead of you.\n\nCalculated with d = sqrt(2Rh), R = 6,371 km, ignoring refraction. Drawing not to scale.\nDirected by L.S.M · Dreamloom Studio (Heosang Gongbang)\n\n#shorts #science",
+ "desc_ko": "바닷가에 서서 눈높이가 약 1.7m일 때 수평선은 약 4.7km 앞에 있습니다. 100m를 오르면 36km, 에베레스트 꼭대기에서는 약 336km까지 보입니다. 그리고 다가가면 수평선은 앞으로 물러납니다.\n\nd = √(2Rh), R = 6,371km로 계산(굴절 무시). 그림은 축척이 맞지 않습니다.\n연출 L.S.M · 허상공방",
+ "tags": [
+  "수평선",
+  "horizon",
+  "지구",
+  "earth",
+  "거리",
+  "distance",
+  "기하",
+  "geometry",
+  "모션그래픽",
+  "motion graphics",
+  "허상공방",
+  "Dreamloom Studio"
+ ],
+ "related": null,
+ "file": "video.mp4",
+ "created": "2026-12-10T01:30:13+00:00",
+ "first_comment": {
+  "en": "About 4.7 km (under 3 miles). That's how far the edge is when you're just standing still. Climb a bit and it moves out with you. What's a view you remember having to climb for?",
+  "ko": "바닷가에 그냥 서 있을 때 수평선은 4.7킬로미터쯤 앞에 있어요. 조금만 올라가도 그 끝이 같이 물러나고요. 땀 흘려 올라가서 본 풍경 중에 아직 기억나는 곳은 어디예요?"
+ }
+}
