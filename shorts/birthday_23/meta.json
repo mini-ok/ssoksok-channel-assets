@@ -1,0 +1,28 @@
+{
+ "slug": "birthday_23",
+ "title_en": "In a Room of 23 People, Two Likely Share a Birthday",
+ "title_ko": "23명이면 생일 같은 사람이 있을 확률 50%",
+ "desc_en": "Put just 23 people in a room and there are 253 possible pairs. The chance that at least two of them share a birthday is about 50.7%.\n\nCalculated: 1 - 365!/(342! x 365^23), assuming 365 equally likely days and ignoring leap years.\nDirected by L.S.M · Dreamloom Studio (Heosang Gongbang)\n\n#shorts #science",
+ "desc_ko": "방에 23명만 모아도 두 사람씩 짝지으면 253쌍입니다. 그중 생일이 같은 두 사람이 있을 확률은 약 50.7%입니다.\n\n계산: 1 - 365!/(342! x 365^23), 365일이 모두 같은 확률이고 윤년은 뺀다고 가정\n연출 L.S.M · 허상공방",
+ "tags": [
+  "생일 문제",
+  "birthday problem",
+  "확률",
+  "probability",
+  "수학",
+  "math",
+  "우연",
+  "coincidence",
+  "모션그래픽",
+  "motion graphics",
+  "허상공방",
+  "Dreamloom Studio"
+ ],
+ "related": null,
+ "file": "video.mp4",
+ "created": "2026-12-10T04:24:36+00:00",
+ "first_comment": {
+  "en": "23 people already makes 253 little chances for a coincidence. Has a stranger ever turned out to share something oddly specific with you — a birthday, a hometown, a name?",
+  "ko": "23명만 모여도 우연이 생길 기회가 253번이나 돼요. 처음 만난 사람이 생일이나 고향, 이름처럼 묘하게 똑같은 걸 가지고 있었던 적 있으세요?"
+ }
+}
