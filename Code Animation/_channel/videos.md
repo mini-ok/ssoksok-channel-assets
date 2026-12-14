@@ -241,3 +241,11 @@ Why Are Honeycombs Hexagons? · Dreamloom Studio (Heosang Gongbang)
 #벌집 #수학 #상식 #shorts
 ```
 - 태그: 벌집, 육각형, 벌집은 왜 육각형일까, honeycomb, hexagon, why are honeycombs hexagons, 벌집 추측, honeycomb conjecture, 토머스 헤일스, Thomas Hales, 수학 상식, math, 상식, 모션그래픽, motion graphics, 종이 애니메이션, paper animation, 허상공방, Dreamloom Studio
+
+### 꺾기 KKEOKGI — zB7uTtWJ98Y (코드 `kkeokgi/`, 2026-12-14 공개, 메타데이터 2026-12-15)
+- EN 제목: Kkeokgi | A Robot Dances on Every Beat in Nine Art Styles — Animated Short
+- KO 제목: 꺾기 | 박마다 꺾는 로봇 춤, 화풍 아홉 가지 — 대사 없는 단편 애니메이션
+- EN 설명: 로봇이 박마다 꺾는 춤(팝핑·락킹·팔 물결·킥·프리즈), 화풍 아홉 가지, 소리도 같은 박자표(150 BPM, 64박)에서 코드로 합성. KKEOKGI · 0:26 · wordless · made with code / #animation #motiongraphics #robotdance
+- KO 설명: 같은 내용 한국어(번역 게시됨) / #단편애니메이션 #모션그래픽 #로봇춤
+- 태그: 꺾기, kkeokgi, 로봇 춤, robot dance, 팝핑, popping, 락킹, locking, 모션그래픽, motion graphics, 단편 애니메이션, animated short, 대사 없는 애니메이션, wordless animation, 허상공방, Dreamloom Studio
+- 동영상·제목 언어 영어, 카테고리 영화/애니메이션, 아동용 아님.
